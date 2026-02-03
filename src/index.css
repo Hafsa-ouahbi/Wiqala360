@@ -1,0 +1,14 @@
+@import "tailwindcss";
+/* use layer base so  the tailw can rewrite over it  */
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+  }
+}
+
+@theme {
+  --color-hafsa: #0e74bc;
+  --color-bg: #f0f9ff;
+
+}
